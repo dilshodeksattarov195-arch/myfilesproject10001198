@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerpave",
+        "uuid": 6428468,
+        "checksum": "l87hcd"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "production"
+    }
+}
